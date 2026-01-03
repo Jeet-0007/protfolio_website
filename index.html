@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Jeet Dey - Portfolio | YCSAS Intern" />
+    <title>Jeet Dey | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="nav-logo"
+          ><span class="logo-text">Jeet</span
+          ><span class="logo-highlight">Dey</span></a
+        >
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#internship" class="nav-link">Internship</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Toggle dark mode"
+          >
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+            <span class="hamburger"></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-container">
+        <div class="hero-bg-shapes">
+          <div class="shape shape-1"></div>
+          <div class="shape shape-2"></div>
+          <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-content">
+          <p class="hero-greeting fade-in">Hello, I'm</p>
+          <h1 class="hero-title fade-in">
+            <span class="name-first">Jeet</span>
+            <span class="name-last">Dey</span>
+          </h1>
+          <p class="hero-subtitle fade-in">
+            Intern at <span class="highlight">YCSAS</span>
+          </p>
+          <p class="hero-description fade-in">
+            A passionate developer building modern web applications. Exploring
+            frontend development and turning creative ideas into reality.
+          </p>
+          <div class="hero-cta fade-in">
+            <a href="#projects" class="btn btn-primary"
+              ><i class="fas fa-rocket"></i> View Projects</a
+            >
+            <a href="#contact" class="btn btn-secondary"
+              ><i class="fas fa-envelope"></i> Contact Me</a
+            >
+          </div>
+          <div class="hero-socials fade-in">
+            <a href="https://github.com/Jeet-0007" target="_blank" class="social-link"
+              ><i class="fab fa-github"></i
+            ></a>
+            <a href="https://linkedin.com/" target="_blank" class="social-link"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a href="mailto:deyj279@gmail.com" class="social-link"
+              ><i class="fas fa-envelope"></i
+            ></a>
+          </div>
+        </div>
+        <div class="scroll-indicator">
+          <div class="mouse"><div class="wheel"></div></div>
+          <p>Scroll Down</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-subtitle">Get To Know</p>
+          <h2 class="section-title">About Me</h2>
+        </div>
+        <div class="about-content">
+          <div class="about-image fade-in">
+            <div class="image-wrapper">
+              <div class="image-placeholder"><i class="fas fa-user"></i></div>
+              <div class="experience-badge">
+                <span class="badge-number">2025</span
+                ><span class="badge-text">Batch</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-text fade-in">
+            <div class="about-cards">
+              <div class="about-card">
+                <i class="fas fa-laptop-code"></i>
+                <h3>Background</h3>
+                <p>
+                  Enthusiastic learner with strong foundation in web
+                  technologies and problem-solving.
+                </p>
+              </div>
+              <div class="about-card">
+                <i class="fas fa-bullseye"></i>
+                <h3>Career Goals</h3>
+                <p>
+                  Aspiring full-stack developer contributing to innovative,
+                  impactful projects.
+                </p>
+              </div>
+              <div class="about-card">
+                <i class="fas fa-graduation-cap"></i>
+                <h3>Why YCSAS?</h3>
+                <p>
+                  Joined to gain hands-on experience and learn from industry
+                  experts.
+                </p>
+              </div>
+            </div>
+            <p class="about-description">
+              I believe in continuous learning. The YCSAS Internship has been an
+              incredible opportunity to apply knowledge to real-world projects
+              and develop essential skills.
+            </p>
+            <a href="#contact" class="btn btn-primary"
+              ><i class="fas fa-comments"></i> Let's Talk</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-subtitle">What I Know</p>
+          <h2 class="section-title">My Skills</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card fade-in">
+            <div class="skill-icon"><i class="fab fa-html5"></i></div>
+            <h3>HTML5</h3>
+            <div class="skill-bar">
+              <div class="skill-progress" data-progress="90"></div>
+            </div>
+            <span class="skill-level">Advanced</span>
+          </div>
+          <div class="skill-card fade-in">
+            <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+            <h3>CSS3</h3>
+            <div class="skill-bar">
+              <div class="skill-progress" data-progress="85"></div>
+            </div>
+            <span class="skill-level">Advanced</span>
+          </div>
+          <div class="skill-card fade-in">
+            <div class="skill-icon"><i class="fab fa-js-square"></i></div>
+            <h3>JavaScript</h3>
+            <div class="skill-bar">
+              <div class="skill-progress" data-progress="80"></div>
+            </div>
+            <span class="skill-level">Intermediate</span>
+          </div>
+          <div class="skill-card fade-in">
+            <div class="skill-icon"><i class="fab fa-react"></i></div>
+            <h3>React</h3>
+            <div class="skill-bar">
+              <div class="skill-progress" data-progress="70"></div>
+            </div>
+            <span class="skill-level">Intermediate</span>
+          </div>
+          <div class="skill-card fade-in">
+            <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+            <h3>Git</h3>
+            <div class="skill-bar">
+              <div class="skill-progress" data-progress="75"></div>
+            </div>
+            <span class="skill-level">Intermediate</span>
+          </div>
+          <div class="skill-card fade-in">
+            <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+            <h3>Node.js</h3>
+            <div class="skill-bar">
+              <div class="skill-progress" data-progress="65"></div>
+            </div>
+            <span class="skill-level">Learning</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Internship Section -->
+    <section class="section internship" id="internship">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-subtitle">My Journey</p>
+          <h2 class="section-title">YCSAS Internship</h2>
+          <p class="section-description">Learning Journey & Experience</p>
+        </div>
+        <div class="internship-banner fade-in">
+          <div class="banner-content">
+            <div class="banner-icon"><i class="fas fa-award"></i></div>
+            <div class="banner-text">
+              <h3>YCSAS Internship — Learning Journey & Experience</h3>
+              <p>
+                A transformative experience in web development and professional
+                growth
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="internship-content">
+          <div class="internship-card fade-in">
+            <div class="card-icon"><i class="fas fa-book-open"></i></div>
+            <h3>Topics Learned</h3>
+            <ul class="topic-list">
+              <li><i class="fas fa-check-circle"></i> Responsive Web Design</li>
+              <li>
+                <i class="fas fa-check-circle"></i> JavaScript Fundamentals
+              </li>
+              <li><i class="fas fa-check-circle"></i> DOM Manipulation</li>
+              <li><i class="fas fa-check-circle"></i> CSS Flexbox & Grid</li>
+              <li>
+                <i class="fas fa-check-circle"></i> Version Control with Git
+              </li>
+              <li><i class="fas fa-check-circle"></i> React Basics</li>
+            </ul>
+          </div>
+          <div class="internship-card fade-in">
+            <div class="card-icon"><i class="fas fa-star"></i></div>
+            <h3>Experience & Outcomes</h3>
+            <ul class="topic-list">
+              <li>
+                <i class="fas fa-arrow-right"></i> Built multiple real-world
+                projects
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i> Collaborated with peers
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i> Mentorship from industry
+                experts
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i> Improved problem-solving
+                skills
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i> Learned best coding practices
+              </li>
+              <li>
+                <i class="fas fa-arrow-right"></i> Enhanced communication skills
+              </li>
+            </ul>
+          </div>
+          <div class="internship-card fade-in">
+            <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+            <h3>Learning Impact</h3>
+            <ul class="topic-list">
+              <li>
+                <i class="fas fa-lightbulb"></i> Gained practical experience
+              </li>
+              <li>
+                <i class="fas fa-lightbulb"></i> Developed strong portfolio
+              </li>
+              <li><i class="fas fa-lightbulb"></i> Built confidence</li>
+              <li><i class="fas fa-lightbulb"></i> Networking with peers</li>
+              <li><i class="fas fa-lightbulb"></i> Ready for challenges</li>
+              <li>
+                <i class="fas fa-lightbulb"></i> Continuous learning mindset
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-subtitle">My Work</p>
+          <h2 class="section-title">Projects & Tasks</h2>
+        </div>
+        <div class="projects-grid">
+          <div class="project-card fade-in">
+            <div class="project-image">
+              <div class="project-placeholder">
+                <i class="fas fa-globe"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="project-link"
+                  ><i class="fas fa-external-link-alt"></i></a
+                ><a href="#" class="project-link"
+                  ><i class="fab fa-github"></i
+                ></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Portfolio Website</h3>
+              <p>
+                Modern, responsive portfolio showcasing skills and projects.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span
+                ><span class="tech-tag">CSS</span
+                ><span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="#" class="btn btn-small">View Project</a>
+            </div>
+          </div>
+          <div class="project-card fade-in">
+            <div class="project-image">
+              <div class="project-placeholder">
+                <i class="fas fa-shopping-cart"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="project-link"
+                  ><i class="fas fa-external-link-alt"></i></a
+                ><a href="#" class="project-link"
+                  ><i class="fab fa-github"></i
+                ></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>E-Commerce Landing</h3>
+              <p>Visually appealing landing page for an e-commerce platform.</p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span
+                ><span class="tech-tag">CSS</span
+                ><span class="tech-tag">Flexbox</span>
+              </div>
+              <a href="#" class="btn btn-small">View Project</a>
+            </div>
+          </div>
+          <div class="project-card fade-in">
+            <div class="project-image">
+              <div class="project-placeholder">
+                <i class="fas fa-tasks"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="project-link"
+                  ><i class="fas fa-external-link-alt"></i></a
+                ><a href="#" class="project-link"
+                  ><i class="fab fa-github"></i
+                ></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Todo List App</h3>
+              <p>
+                Functional to-do list with add, delete, and complete features.
+              </p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span
+                ><span class="tech-tag">CSS</span
+                ><span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="#" class="btn btn-small">View Project</a>
+            </div>
+          </div>
+          <div class="project-card fade-in">
+            <div class="project-image">
+              <div class="project-placeholder">
+                <i class="fas fa-calculator"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="project-link"
+                  ><i class="fas fa-external-link-alt"></i></a
+                ><a href="#" class="project-link"
+                  ><i class="fab fa-github"></i
+                ></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Calculator App</h3>
+              <p>Sleek calculator with basic arithmetic operations.</p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span
+                ><span class="tech-tag">CSS</span
+                ><span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="#" class="btn btn-small">View Project</a>
+            </div>
+          </div>
+          <div class="project-card fade-in">
+            <div class="project-image">
+              <div class="project-placeholder">
+                <i class="fas fa-cloud-sun"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="project-link"
+                  ><i class="fas fa-external-link-alt"></i></a
+                ><a href="#" class="project-link"
+                  ><i class="fab fa-github"></i
+                ></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Weather Dashboard</h3>
+              <p>Weather app displaying current conditions using API.</p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span
+                ><span class="tech-tag">CSS</span
+                ><span class="tech-tag">API</span>
+              </div>
+              <a href="#" class="btn btn-small">View Project</a>
+            </div>
+          </div>
+          <div class="project-card fade-in">
+            <div class="project-image">
+              <div class="project-placeholder">
+                <i class="fas fa-palette"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="project-link"
+                  ><i class="fas fa-external-link-alt"></i></a
+                ><a href="#" class="project-link"
+                  ><i class="fab fa-github"></i
+                ></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Color Palette Generator</h3>
+              <p>Tool generating beautiful color palettes for designers.</p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span
+                ><span class="tech-tag">CSS</span
+                ><span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="#" class="btn btn-small">View Project</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-subtitle">Get In Touch</p>
+          <h2 class="section-title">Contact Me</h2>
+        </div>
+        <div class="contact-content">
+          <div class="contact-info fade-in">
+            <h3>Let's Connect</h3>
+            <p>
+              Feel free to reach out for collaborations, opportunities, or a
+              friendly chat!
+            </p>
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                <div class="contact-text">
+                  <h4>Email</h4>
+                  <a href="mailto:deyj279@gmail.com">deyj279@gmail.com</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fab fa-github"></i></div>
+                <div class="contact-text">
+                  <h4>GitHub</h4>
+                  <a href="https://github.com/Jeet-0007" target="_blank"
+                    >github.com/Jeet-0007</a
+                  >
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fab fa-linkedin-in"></i>
+                </div>
+                <div class="contact-text">
+                  <h4>LinkedIn</h4>
+                  <a href="https://linkedin.com/" target="_blank"
+                    >linkedin.com/in/jeetdey</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form-wrapper fade-in">
+            <form class="contact-form" id="contact-form">
+              <div class="form-group">
+                <label for="name">Your Name</label
+                ><input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="John Doe"
+                  required
+                /><span class="error-message" id="name-error"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Your Email</label
+                ><input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="john@example.com"
+                  required
+                /><span class="error-message" id="email-error"></span>
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label
+                ><input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  placeholder="Project Inquiry"
+                  required
+                /><span class="error-message" id="subject-error"></span>
+              </div>
+              <div class="form-group">
+                <label for="message">Your Message</label
+                ><textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="Hello Jeet..."
+                  required
+                ></textarea
+                ><span class="error-message" id="message-error"></span>
+              </div>
+              <button type="submit" class="btn btn-primary btn-submit">
+                <span class="btn-text">Send Message</span
+                ><i class="fas fa-paper-plane"></i>
+              </button>
+              <div class="form-success" id="form-success">
+                <i class="fas fa-check-circle"></i>
+                <p>Thank you! Your message has been sent.</p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <span class="logo-text">Jeet</span
+            ><span class="logo-highlight">Dey</span>
+          </div>
+          <div class="footer-socials">
+            <a href="https://github.com/Jeet-0007" target="_blank" class="social-link"
+              ><i class="fab fa-github"></i
+            ></a>
+            <a href="https://linkedin.com/" target="_blank" class="social-link"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a href="deyj279@gmail.com" class="social-link"
+              ><i class="fas fa-envelope"></i
+            ></a>
+          </div>
+          <p class="footer-text">&copy; 2025 Jeet Dey. All Rights Reserved.</p>
+          <p class="footer-credit">
+            Built with <i class="fas fa-heart"></i> during YCSAS Internship
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+    <script src="script.js"></script>
+  </body>
+</html>
